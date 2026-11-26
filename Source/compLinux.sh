@@ -7,4 +7,8 @@ if [ $? -eq 0 ]; then
 else
     echo "Erro na compilacao."
     exit 1
+<<<<<<< HEAD
 fi
+=======
+fi
+>>>>>>> cdc642e (compLinux.sh)
